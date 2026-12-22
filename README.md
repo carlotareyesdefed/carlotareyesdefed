@@ -44,4 +44,4 @@ Continuando mi formación en desarrollo web, mejorando mis conocimientos de prog
 
 **GitHub:** [@carlotareyesdefed](https://github.com/carlotareyesdefed)
 
-**Portfolio:** [Visitar mi portfolio](https://carlotareyesdefed.github.io/)
+**Portfolio:** [Visitar mi portfolio](https://carlotareyesdefed.github.io/portfolio/)
